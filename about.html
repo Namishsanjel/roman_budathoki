@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Roman Budhathoki | Professional Violinist</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header (consistent across all pages) -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Roman Budhathoki</a>
+            
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link active">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="teaching.html" class="nav-link">Teaching</a>
+                </li>
+                <li class="nav-item">
+                    <a href="performances.html" class="nav-link">Performances</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section about-section">
+        <div class="container">
+            <h1 class="section-title">About Roman</h1>
+            
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="lead-text">Roman Budhathoki is a professional violinist based in Kathmandu, Nepal, with over 15 years of experience performing, teaching, and recording music.</p>
+                        
+                        <h2 class="content-title">Musical Journey</h2>
+                        <p>Roman's journey with the violin began in his early years, and since then, it has become the core of his life. Over the years, he's performed at countless live shows, collaborated in studio sessions, and shared his music with audiences across a wide range of events and platforms.</p>
+                        
+                        <h2 class="content-title">Education & Training</h2>
+                        <ul class="styled-list">
+                            <li><i class="fas fa-graduation-cap"></i> Studied under Surendra Maharjan at Sol Fa Academy</li>
+                            <li><i class="fas fa-graduation-cap"></i> Learned from Rajkumar Shrestha at the Narayan Gopal Music Trust</li>
+                            <li><i class="fas fa-award"></i> Completed 4th Grade Violin Exam from ABRSM, London (2013)</li>
+                            <li><i class="fas fa-globe-europe"></i> Colorstrings teacher training in Finland (2013)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="about-media">
+                    <div class="image-container">
+                        <img src="assets/images/about/roman-portrait.jpg" alt="Roman Budhathoki portrait" class="about-image">
+                        <div class="image-caption">Roman Budhathoki - Professional Violinist</div>
+                    </div>
+                    <div class="image-container">
+                        <img src="assets/images/about/roman-performing.jpg" alt="Roman performing" class="about-image">
+                        <div class="image-caption">Live Performance</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (consistent across all pages) -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.youtube.com/@thenepaliviolinist" target="_blank" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://www.instagram.com/romanviolin7/" target="_blank" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/WRomanzz" target="_blank" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.tiktok.com/@romanviolin7" target="_blank" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> romanviolinktm@gmail.com</p>
+                <p><i class="fas fa-phone"></i> 9808080112</p>
+            </div>
+            <p class="copyright">&copy; <span id="year"></span> Roman Budhathoki. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        // Update copyright year automatically
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
